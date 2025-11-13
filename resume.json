@@ -1,0 +1,120 @@
+{
+  "basics": {
+    "name": "Stanley Odhiambo",
+    "label": "IT Professional",
+    "email": "odhiambo.stanley.ochieng@gmail.com",
+    "phone": "+254768478955",
+    "url": "https://linkedin.com/in/stanley-odhiambo-8ab497292",
+    "summary": "Highly skilled and results-oriented IT professional with a background in Information Technology. I utilize my technical expertise and industry knowledge to contribute to organizational success. Equipped with Cisco certifications, I deliver exceptional IT solutions and support business growth.",
+    "location": {
+      "city": "Nairobi",
+      "country": "Kenya"
+    }
+  },
+  "education": [
+    {
+      "institution": "KCA University",
+      "area": "Information Technology",
+      "studyType": "Associate's",
+      "startDate": "2022-01",
+      "endDate": "2023-12"
+    },
+    {
+      "institution": "Koderobara High School",
+      "area": "KCSE",
+      "studyType": "Certification",
+      "startDate": "2017-02",
+      "endDate": "2020-04"
+    },
+    {
+      "institution": "Nyakwera Primary School",
+      "area": "KCPE",
+      "studyType": "Certification",
+      "startDate": "2003-01",
+      "endDate": "2014-11"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Cisco Certified Network Associate (CCNA)",
+      "issuer": "Cisco"
+    },
+    {
+      "name": "Introduction to Cyber Security",
+      "issuer": "Cisco"
+    }
+  ],
+  "work": [
+    {
+      "name": "Circuit Business System",
+      "position": "IT Intern",
+      "location": "Nairobi, Kenya",
+      "startDate": "2023-08",
+      "endDate": "2024-01",
+      "summary": "Assisted in maintaining and upgrading computer systems, ensuring optimal performance and longevity.",
+      "highlights": [
+        "Installed, configured, and maintained computer systems and peripherals.",
+        "Upgraded hardware components such as memory and hard drives.",
+        "Performed routine maintenance to ensure equipment longevity.",
+        "Installed, configured, and updated software applications.",
+        "Provided support for Windows, Linux, and macOS.",
+        "Troubleshot software-related issues."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Technical Skills",
+      "keywords": [
+        "HTML/CSS",
+        "Java",
+        "Digital Ocean",
+        "Excel/Numbers/Sheets",
+        "Business Analytics",
+        "Adobe Illustrator",
+        "Data Structures & Algorithms",
+        "Computer Networking",
+        "Adobe Premiere Pro",
+        "Git"
+      ]
+    },
+    {
+      "name": "Soft Skills",
+      "keywords": [
+        "Communication",
+        "Time Management"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    },
+    {
+      "language": "Kiswahili",
+      "fluency": "Fluent"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Reading"
+    },
+    {
+      "name": "Travelling"
+    },
+    {
+      "name": "Table Tennis"
+    }
+  ],
+  "references": [
+    {
+      "name": "Mrs. Sharon Brenda Anyango",
+      "reference": "Lecturer at KCA University | +254721262142"
+    },
+    {
+      "name": "Mr. Fred Mbata",
+      "reference": "Workshop Manager at Circuit Business System | +25424747629"
+    }
+  ]
+}
